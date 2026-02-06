@@ -2093,8 +2093,9 @@ Public Class frmOutLetter
             UpdateLoanBalanceStatus(SubStatus)
 
             ' =============================
-            ' Insert ลง pLegalContract ถ้ายังไม่มี -->ขอส่งฟ้อง
+            ' Insert ลง pLegalContract ถ้ายังไม่มี -->ขอส่งฟ้อง 
             ' =============================
+            Dim ContractType As String = If(ConType = "H", "TH", "M") 'เพื่อเช่าซื้อ
             InsertLegalContractIfNotExist("M")
             ' -----------------------------
             ' กระบวนการหลังบันทึก
